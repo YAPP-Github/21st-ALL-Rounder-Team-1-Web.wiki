@@ -30,7 +30,8 @@ Base by. [Gitmoji](https://gitmoji.dev/)
 🐛 = :bug: // 버그를 발견했을 때
 🚑 = :ambulance: // 버그를 고칠 때
 🩹 = :adhesive_bandage: // 사소한 코드 또는 언어를 변경할 때
-🔥 = :fire: // 코드 또는 파일 제거할 때
+🚚 = :truck: // 파일명, 디렉터리명 변경할 때
+🔥 = :fire: // 코드 또는 파일, 디렉터리 제거할 때
 🍱 = :bento: // 유틸함수, 타입, 상수, 정적 리소스들을 추가할 때
 ➕ = :heavy_plus_sign: // 의존성 패키지 추가했을 때
 ➖ = :heavy_minus_sign: // 의존성 패키지 제거했을 때
