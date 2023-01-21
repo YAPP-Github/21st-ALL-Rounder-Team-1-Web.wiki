@@ -29,6 +29,7 @@ Base by. [Gitmoji](https://gitmoji.dev/)
 🎨 = :art: // 코드의 형식, 구조를 개선 할 때
 🐛 = :bug: // 버그를 발견했을 때
 🚑 = :ambulance: // 버그를 고칠 때
+💥 = :boom: // Merge Conflict 발생했을 때
 🩹 = :adhesive_bandage: // 사소한 코드 또는 언어를 변경할 때
 🚚 = :truck: // 파일명, 디렉터리명 변경할 때
 🔥 = :fire: // 코드 또는 파일, 디렉터리 제거할 때
